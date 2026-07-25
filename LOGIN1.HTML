@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login</title>
+
+<style>
+body{
+    font-family:Arial;
+    background:#84a6fe;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+div{
+    width:250px;
+    padding:20px;
+    background:#000;
+    border:1px solid #fff;
+    color:#fff;   /* Text color */
+}
+input{
+    width:100%;
+    margin:5px 0;
+}
+input[type="submit"]{
+    background:#84a6fe;
+    color:#fff;
+}
+</style>
+
+</head>
+<body>
+
+<div>
+<h2>Login</h2>
+
+<form action="login.php" method="POST">
+Username<br>
+<input type="text" name="uname"><br>
+
+Password<br>
+<input type="password" name="pwd"><br>
+
+<input type="submit" value="Login">
+</form>
+
+</div>
+
+</body>
+</html>

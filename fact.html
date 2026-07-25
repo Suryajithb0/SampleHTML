@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Factorial</title>
+</head>
+<body>
+
+<h2>Factorial of a Number</h2>
+
+<input type="number" id="num" placeholder="Enter a number">
+
+<button onclick="findFactorial()">Find Factorial</button>
+
+<script>
+function findFactorial() {
+    var n = Number(document.getElementById("num").value);
+    var fact = 1;
+
+    for (var i = 1; i <= n; i++) {
+        fact = fact * i;
+    }
+
+    alert("Factorial = " + fact);
+}
+</script>
+
+</body>
+</html>
